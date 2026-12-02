@@ -1,0 +1,91 @@
+<!-- Adicione este botão no menu principal -->
+<button id="modo-anime" class="botao-anime-menu">
+    <span>🎌</span>
+    <span>
+        <strong>Anime Guess</strong>
+        <small>Descubra personagens de animes</small>
+    </span>
+    <span class="seta">›</span>
+</button>
+
+<!-- Substitua a seção antiga do modo Anime por esta -->
+<section id="tela-anime" class="tela-anime" style="display: none;">
+    <header class="anime-topo">
+        <button id="anime-voltar-lobby" class="anime-voltar">← Menu principal</button>
+        <div>
+            <p class="anime-etiqueta">MODO ESPECIAL</p>
+            <h1>Anime <span>Guess</span></h1>
+            <p class="anime-subtitulo">Escolha um universo e descubra o personagem secreto.</p>
+        </div>
+    </header>
+
+    <!-- Lobby -->
+    <div id="anime-lobby">
+        <div class="anime-lobby-titulo">
+            <div>
+                <h2>Escolha seu anime</h2>
+                <p>Selecione uma série para começar a adivinhar.</p>
+            </div>
+            <span id="anime-total-series" class="anime-contador">0 animes</span>
+        </div>
+
+        <div id="anime-lista-series" class="anime-lista-series"></div>
+    </div>
+
+    <!-- Partida -->
+    <div id="anime-partida" style="display: none;">
+        <div class="anime-partida-topo">
+            <button id="anime-voltar-series" class="anime-voltar">← Trocar anime</button>
+            <div>
+                <span class="anime-etiqueta">ANIME SELECIONADO</span>
+                <h2 id="anime-nome-serie"></h2>
+            </div>
+        </div>
+
+        <div class="anime-caixa-palpite">
+            <label for="anime-palpite">Quem é o personagem secreto?</label>
+            <div class="anime-campo-linha">
+                <input
+                    id="anime-palpite"
+                    type="text"
+                    autocomplete="off"
+                    placeholder="Digite o nome de um personagem..."
+                >
+                <button id="anime-enviar">Palpitar</button>
+            </div>
+            <div id="anime-sugestoes" class="anime-sugestoes"></div>
+            <p id="anime-mensagem" class="anime-mensagem"></p>
+        </div>
+
+        <div class="anime-legenda">
+            <span><i class="anime-cor certa"></i> Correto</span>
+            <span><i class="anime-cor parcial"></i> Parcial</span>
+            <span><i class="anime-cor errada"></i> Diferente</span>
+        </div>
+
+        <div class="anime-tabela-container">
+            <table class="anime-tabela">
+                <thead>
+                    <tr>
+                        <th>Personagem</th>
+                        <th>Gênero</th>
+                        <th>Cabelo</th>
+                        <th>Poder</th>
+                        <th>Grupo</th>
+                    </tr>
+                </thead>
+                <tbody id="anime-tentativas"></tbody>
+            </table>
+        </div>
+
+        <div id="anime-resultado" class="anime-resultado" style="display: none;">
+            <p class="anime-etiqueta">PERSONAGEM REVELADO</p>
+            <h2 id="anime-resultado-titulo"></h2>
+            <p id="anime-resultado-texto"></p>
+            <button id="anime-jogar-novamente">Jogar novamente</button>
+            <button id="anime-voltar-lobby-resultado" class="anime-botao-secundario">
+                Escolher outro anime
+            </button>
+        </div>
+    </div>
+</section>
